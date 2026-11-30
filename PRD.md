@@ -1,14 +1,14 @@
 # PRODUCT REQUIREMENTS DOCUMENT (PRD) 
 
- 1. Document Information
+1. Document Information
 
 -   Product Name: HostelFix
 -   Version: 1.0
--   Author: Commit Crew
+-   Authors: Commit Crew
 -   Date: 11/23/2026
 -   Status: Draft
 
- 2. Product Overview
+2. Product Overview
 
 HostelFix is a web-based hostel maintenance reporting system designed to
 track maintenance issues in hostels and act as a bridge between the

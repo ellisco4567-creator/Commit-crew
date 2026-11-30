@@ -1,2 +1,2 @@
-# week2-team-repo
+# week2-team1-repo
 week 2 project
