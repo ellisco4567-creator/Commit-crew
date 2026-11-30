@@ -1,4 +1,4 @@
-# PRODUCT REQUIREMENTS DOCUMENT (PRD) by Commit Crew
+# PRODUCT REQUIREMENTS DOCUMENT (PRD) 
 
 1. Document Information
 
